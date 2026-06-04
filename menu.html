@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> MENU BLOOM'S CAFÉ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+<a href="index.html" class="nav-logo">
+  <img src="images/logo.jpg" alt="Bloom's Café" class="nav-logo-img" />
+  <span class="nav-logo-text">BLOOM'S <span>CAFÉ</span></span>
+</a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html" class="active">Menu</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <h1>OUR <span>MENU</span></h1>
+</div>
+
+<!-- FILTER TABS -->
+<div class="filter-section">
+  <div class="filter-tabs">
+    <button class="tab-btn active" data-filter="all">All</button>
+    <button class="tab-btn" data-filter="coffee">☕ Coffee</button>
+    <button class="tab-btn" data-filter="non-coffee">🍵 Non-Coffee</button>
+    <button class="tab-btn" data-filter="pastries">🧁 Pastries</button>
+    <button class="tab-btn" data-filter="sandwiches">🥪 Sandwiches</button>
+  </div>
+</div>
+
+<!-- MENU CONTENT -->
+<div class="menu-content">
+
+  <!-- COFFEE -->
+  <div class="menu-category reveal" data-category="coffee">
+    <h2 class="menu-category-title">☕ <span>Coffee</span> Drinks</h2>
+    <div class="menu-divider"></div>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/rose-latte.jpg" alt="Rose Latte">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Rose Latte</div>
+                <div class="item-desc">
+                    Silky espresso with rose-infused steamed milk and a hint of vanilla.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱99</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/caramel-macchiato.jpg" alt="Caramel Macchiato">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Caramel Macchiato</div>
+                <div class="item-desc">
+                    Rich espresso with creamy milk and golden caramel drizzle. 
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱115</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/bloom-creme-latte.jpg" alt="Bloom Crème Latte">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Bloom Crème Latte</div>
+                <div class="item-desc">
+                    Our signature crème latte — smooth, velvety, and wonderfully unforgettable.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱110</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/white-mocha.jpg" alt="White Mocha Latte">
+            </div>
+            <div class="item-info">
+                <div class="item-name">White Mocha Latte</div>
+                <div class="item-desc">
+                    Decadent white chocolate blended with espresso and frothy steamed milk.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱120</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/iced-americano.jpg" alt="Iced Americano">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Iced Americano</div>
+                <div class="item-desc">
+                    Bold double-shot espresso poured over crystal-clear ice. Clean and refreshing.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱85</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/vanilla-iced-coffee.jpg" alt="Vanilla Iced Coffee">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Vanilla Iced Coffee</div>
+                <div class="item-desc">
+                    Cold brew coffee sweetened with Madagascar vanilla syrup and light cream.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱100</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+    </div>
+</div>
+
+  <!-- NON-COFFEE -->
+<div class="menu-category reveal" data-category="non-coffee">
+    <h2 class="menu-category-title">🍵 <span>Non-Coffee</span> Drinks</h2>
+    <div class="menu-divider"></div>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/sakura-tea.jpg" alt="Iced Sakura Tea">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Iced Sakura Tea</div>
+                <div class="item-desc">
+                    Refreshing sakura-infused green tea served over crystal-clear ice with honey.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱95</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/strawberry-matcha.jpg" alt="Strawberry Matcha">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Strawberry Matcha</div>
+                <div class="item-desc">
+                    Earthy premium matcha layered with fresh strawberry purée and oat milk.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱115</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/pink-lychee.jpg" alt="Pink Lychee Latte">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Pink Lychee Latte</div>
+                <div class="item-desc">
+                    Creamy lychee-infused milk with a hint of rose syrup. Dreamy and refreshing.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱105</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/chamomile-honey.jpg" alt="Chamomile Honey">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Chamomile Honey</div>
+                <div class="item-desc">
+                    Soothing chamomile tea sweetened with wild honey. Perfect evening companion.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱90</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/calamansi-mint-cooler.jpg" alt="Calamansi Mint Cooler">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Calamansi Mint Cooler</div>
+                <div class="item-desc">
+                    Fresh calamansi juice with mint leaves and sparkling water. Zesty and bright.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱85</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/hot-chocolate-bloom.jpg" alt="Hot Chocolate Bloom">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Hot Chocolate Bloom</div>
+                <div class="item-desc">
+                    Rich Belgian cocoa blended with steamed milk and pink Himalayan salt.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱100</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+    </div>
+</div>
+
+  <!-- PASTRIES -->
+  <div class="menu-category reveal" data-category="pastries">
+    <h2 class="menu-category-title">🧁 <span>Pastries</span> Sweets</h2>
+    <div class="menu-divider"></div>
+
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/rose-croissant.jpg" alt="Rose Croissant">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Rose Croissant</div>
+                <div class="item-desc">
+                    Buttery, flaky croissant filled with rose cream and dusted with powdered sugar.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱75</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/pink-velvet-cupcake.jpg" alt="Pink Velvet Cupcake">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Pink Velvet Cupcake</div>
+                <div class="item-desc">
+                    Moist pink velvet cake topped with silky cream cheese frosting.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱65</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/strawberry-tart.jpg" alt="Strawberry Tart">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Strawberry Tart</div>
+                <div class="item-desc">
+                    Crisp pastry shell filled with vanilla custard and crowned with fresh strawberries.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱85</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-image">
+                <img src="images/cheesecake-slice.jpg" alt="Cheesecake Slice">
+            </div>
+            <div class="item-info">
+                <div class="item-name">Cheesecake Slice</div>
+                <div class="item-desc">
+                    Classic New York-style cheesecake with a buttery graham crust and berry compote.
+                </div>
+                <div class="item-footer">
+                    <span class="item-price">₱95</span>
+                </div>
+            </div>
+            <button class="add-btn">+</button>
+        </div>
+
+    </div>
+</div>
+
+  <!-- SANDWICHES -->
+<!-- SANDWICHES -->
+<div class="menu-category reveal" data-category="sandwiches">
+  <h2 class="menu-category-title">🥪 <span>Sandwiches</span></h2>
+  <div class="menu-divider"></div>
+
+  <div class="menu-grid">
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/classic-club.jpg" alt="Classic Club Sandwich">
+      </div>
+      <div class="item-info">
+        <div class="item-name">Classic Club Sandwich</div>
+        <div class="item-desc">
+          Triple-layer sandwich with chicken, bacon, lettuce, tomato, and mayo.
+        </div>
+        <div class="item-footer">
+          <span class="item-price">₱145</span>
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/Ham and Cheese.jpg" alt="Ham & Cheese Sandwich">
+      </div>
+      <div class="item-info">
+        <div class="item-name">Ham & Cheese Sandwich</div>
+        <div class="item-desc">
+          Sliced ham and melted cheese served on toasted artisan bread.
+        </div>
+        <div class="item-footer">
+          <span class="item-price">₱120</span>
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/chicken-pesto.jpg" alt="Chicken Pesto Sandwich">
+      </div>
+      <div class="item-info">
+        <div class="item-name">Chicken Pesto Sandwich</div>
+        <div class="item-desc">
+          Grilled chicken breast with basil pesto, tomatoes, and mozzarella cheese.
+        </div>
+        <div class="item-footer">
+          <span class="item-price">₱165</span>
+
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/tuna-melt.jpg" alt="Tuna Melt">
+      </div>
+      <div class="item-info">
+        <div class="item-name">Tuna Melt</div>
+        <div class="item-desc">
+          Creamy tuna salad topped with melted cheddar cheese on toasted bread.
+        </div>
+        <div class="item-footer">
+          <span class="item-price">₱135</span>
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/veggie-sandwich.jpg" alt="Garden Veggie Sandwich">
+      </div>
+      <div class="item-info">
+        <div class="item-name">Garden Veggie Sandwich</div>
+        <div class="item-desc">
+          Fresh lettuce, cucumber, tomato, avocado, and cream cheese.
+        </div>
+        <div class="item-footer">
+          <span class="item-price">₱125</span>
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+
+    <div class="menu-item">
+      <div class="item-image">
+        <img src="images/bbq-chicken.jpg" alt="BBQ Chicken Sandwich">
+      </div>
+      <div class="item-info">
+        <div class="item-name">BBQ Chicken Sandwich</div>
+        <div class="item-desc">
+          Tender BBQ chicken, lettuce, and creamy coleslaw in a toasted bun.
+        </div>
+        
+        <div class="item-footer">
+          <span class="item-price">₱175</span>
+        </div>
+      </div>
+      <button class="add-btn">+</button>
+    </div>
+   </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="images/logo.jpg" alt="Bloom's Café" class="footer-logo-img" />
+      <p>Uplifting everyone with fast, delicious, high-quality, and surprisingly affordable beverages — one cup at a time.</p>
+    </div>
+    <div class="footer-col"><h4>Explore</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Info</h4><ul><li><Careers></li><li>Privacy Policy</li><li>Terms of Use</a></li></ul></div>
+    <div class="footer-col"><h4>Hours</h4><ul><li>Mon–Fri: 7am–9pm</li><li>Sat: 8am–10pm</li><li>Sun: 9am–8pm</li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Bloom's Café. All rights reserved.</p>  
+  </div>
+</footer>
+</body>
+</html>
